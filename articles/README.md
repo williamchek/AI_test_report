@@ -95,3 +95,45 @@ TSMC's board approved up to US$1 billion for stakes in Anthropic and OpenAI, but
 | 2026-11-19 | [AI 審查員「省 token」的承諾：同一份程式碼，它花了 30 倍，抓到一樣的 bug](2026-11-19-open-code-review.md) | 繁中 |
 
 Alibaba's open-code-review promises better precision than Claude Code at one-ninth the tokens. Tested on a 16GB Mac mini with a local 8B model, it caught 2 of 3 planted bugs in a 53-line diff — the same as a plain prompt that used 1,352 tokens instead of 41,257 — missed every bug in a 203-line diff, and its whole-repo scan silently skipped a file that timed out. Inside: the 30× token gap, the race condition no mode caught, and what the tool actually buys you (fewer false alarms, not more catches).
+
+| Date | Title | Language |
+|------|-------|----------|
+| 2026-12-10 | [夜班交給機器人：台灣病房裡，一台小車的 90 分鐘](2026-12-10-robot-night-patrol.md) | 繁中 |
+
+A small robot patrols Taiwan's wards at night, measuring breathing and heart rate without touching patients or turning on the lights — saving about 90 minutes a shift at one nursing home. Inside: the Sigma robot at Banqiao Veterans Home and Xinying Hospital, the 42-of-50-beds screening split, the nursing shortage behind it, and the nurse-patient ratio law that passed in May 2026 but doesn't take effect until May 2028.
+
+| Date | Title | Language |
+|------|-------|----------|
+| 2026-12-10 | [「夠好」的 AI 終於可以搬回家了：一張顯卡，能不能換掉每月 200 美元的訂閱？](2026-12-10-local-ai-good-enough.md) | 繁中 |
+
+A blogger cancelled his Claude subscription and ran everything on a single 24GB GPU at home. The models check out — but the math depends on which tier you were paying for: months to break even on Ultra, years on Pro. Inside: Qwen3.8-27B and Inkling 2 Mini, the GPU price surge, and the Hacker News pushback that it's only "good enough" for some.
+
+| Date | Title | Language |
+|------|-------|----------|
+| 2026-12-10 | [12 月 31 日午夜，你的 LINE 可能整個消失](2026-12-10-line-facebook-deadline.md) | 繁中 |
+
+LINE accounts registered only through Facebook — with no phone number attached — will be deleted at midnight on December 31, 2026, with stickers, tokens, chat history and friend lists gone for good. Inside: the two-condition test, the 30-second check, why one phone number can't rescue two accounts, and the phishing messages already riding on the deadline.
+
+| Date | Title | Language |
+|------|-------|----------|
+| 2026-12-10 | [把資料中心送上「太空」：當 AI 的電不夠用，答案是離開地球](2026-12-10-space-datacenter.md) | 繁中 |
+
+Nvidia and SpaceX want to put data centers in orbit — 72 Rubin GPUs on a half-ton satellite, with FCC approval for up to a million Starmind satellites. Inside: why space (uninterrupted sun, free cooling), the 2027 launch target that isn't a commitment, the astronomers calling it catastrophic, and what it means for power-hungry Taiwan.
+
+| Date | Title | Language |
+|------|-------|----------|
+| 2026-12-10 | [學校沒收手機三年，成績真的變好了嗎？：哈佛說一年多出兩週，另一份研究說幾乎是零](2026-12-10-phone-ban-scores.md) | 繁中 |
+
+Harvard tracked 3.3 million students and found strict phone bans — phones locked in pouches all day — lift scores by about one to two weeks a year. Another national study says the average effect is near zero. Inside: why three studies disagree, the strictness variable, and Taiwan's own ban draft, delayed past its September 2025 start with no local data yet.
+
+| Date | Title | Language |
+|------|-------|----------|
+| 2026-12-10 | [當算力變成水電：台灣的「Token Factory」賭局](2026-12-10-token-factory.md) | 繁中 |
+
+Taiwan's digital minister wants to turn compute into a utility — a "Token Factory" selling AI tokens like water and electricity, with models that carry a Taiwanese point of view. Inside: the foundry analogy, the two-competitor plan, the 6.5-billion-token sovereign corpus, and the five doubts, from demand to power.
+
+| Date | Title | Language |
+|------|-------|----------|
+| 2026-12-10 | [AI 寫了四個月程式，我連排序都不會寫了](2026-12-10-aoc-skill-decay.md) | 繁中 |
+
+Advent of Code 2026 turned into a confession booth: developers who leaned on AI for months found they couldn't write a sort by hand. Inside: the METR experiment where AI made senior developers 19% slower, MIT's "cognitive debt" study, and the automation irony — from Air France 447 to GPS — plus the case that the skill isn't lost, it's moved.
