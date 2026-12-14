@@ -30,6 +30,7 @@ Long-form deep-research features, in English and Traditional Chinese: [articles/
 
 ## Past editions
 
+- [2026-12-14](reports/2026-12-14.md)
 - [2026-12-13](reports/2026-12-13.md)
 - [2026-12-12](reports/2026-12-12.md)
 - [2026-12-11](reports/2026-12-11.md)
@@ -59,4 +60,3 @@ Long-form deep-research features, in English and Traditional Chinese: [articles/
 - [2026-11-15](reports/2026-11-15.md)
 - [2026-11-14](reports/2026-11-14.md)
 - [2026-11-13](reports/2026-11-13.md)
-- [2026-11-12](reports/2026-11-12.md)
