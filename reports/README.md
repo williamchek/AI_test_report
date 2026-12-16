@@ -2,8 +2,9 @@
 
 Every daily edition since 2026-10-14, newest first. The [README](../README.md) lists the latest 30; this page keeps the full archive reachable.
 
-## 2026-12 (14 editions)
+## 2026-12 (15 editions)
 
+- [2026-12-16](2026-12-16.md) — Today's top project needs a model I cannot feed it, Oxide says read the code yourself, and a thinking tool that does not think.
 - [2026-12-15](2026-12-15.md) — A support desk that fits in 114 MB of memory, a year of not writing code, and Wikipedia on tap for your agent.
 - [2026-12-14](2026-12-14.md) — An AI hacker that refused to run as root, a slot machine in your editor, and twelve alerts hiding in two pinned packages.
 - [2026-12-13](2026-12-13.md) — A menu that jumps when you change your mind, a database guard that caught my sneaky delete, and Zed's interface engine arrives on Trending.
