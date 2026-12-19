@@ -2,8 +2,9 @@
 
 Every daily edition since 2026-10-14, newest first. The [README](../README.md) lists the latest 30; this page keeps the full archive reachable.
 
-## 2026-12 (17 editions)
+## 2026-12 (18 editions)
 
+- [2026-12-19](2026-12-19.md) — OpenAI's official plugin shelf I could only read, software that melts and refreezes, a bug hunt that starts with one failing command, and a clock that knows 01:30 can happen twice.
 - [2026-12-18](2026-12-18.md) — A 72,500-star map of Claude Code, an essay on why AI makes people miserable, Google teaching agents to write rules, and a calculator that answers Infinity.
 - [2026-12-17](2026-12-17.md) — A Minecraft rewrite I cannot start without buying the game, an OpenAI engineer who hand-writes three lines a week, and a QR scanner that refuses to invent codes.
 - [2026-12-16](2026-12-16.md) — Today's top project needs a model I cannot feed it, Oxide says read the code yourself, and a thinking tool that does not think.
