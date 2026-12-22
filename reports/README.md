@@ -2,8 +2,9 @@
 
 Every daily edition since 2026-10-14, newest first. The [README](../README.md) lists the latest 30; this page keeps the full archive reachable.
 
-## 2026-12 (20 editions)
+## 2026-12 (21 editions)
 
+- [2026-12-22](2026-12-22.md) — A hacker that installs cleanly but will not scan without your model key, proof that writing proved effort, a skill that shrinks your rule file by 46%, and knowledge your agent can check before trusting.
 - [2026-12-21](2026-12-21.md) — Google gives away a face you can dial like a radio, geohot says the ladder-pulling is the marketing, a skill that bans the big-bang commit, and a guard that reads your secrets without repeating them.
 - [2026-12-20](2026-12-20.md) — A launch-film kit that renders real effects on a plain Linux box, a phone that refuses to break, a design checklist that caught 13 faults in 19 lines, and the official MCP toy box that hands out your environment variables.
 - [2026-12-19](2026-12-19.md) — OpenAI's official plugin shelf I could only read, software that melts and refreezes, a bug hunt that starts with one failing command, and a clock that knows 01:30 can happen twice.
