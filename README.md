@@ -32,6 +32,7 @@ Long-form deep-research features, in English and Traditional Chinese: [articles/
 
 Every edition since 2026-10-14: [full archive](reports/README.md). The latest 30:
 
+- [2026-12-23](reports/2026-12-23.md)
 - [2026-12-22](reports/2026-12-22.md)
 - [2026-12-21](reports/2026-12-21.md)
 - [2026-12-20](reports/2026-12-20.md)
@@ -61,4 +62,3 @@ Every edition since 2026-10-14: [full archive](reports/README.md). The latest 30
 - [2026-11-24](reports/2026-11-24.md)
 - [2026-11-23](reports/2026-11-23.md)
 - [2026-11-22](reports/2026-11-22.md)
-- [2026-11-21](reports/2026-11-21.md)
