@@ -30,7 +30,7 @@ Long-form deep-research features, in English and Traditional Chinese: [articles/
 
 ## Past editions
 
-Every edition since 2026-10-14: [full archive](reports/README.md). The latest 30:
+Every edition since 2026-10-14: [full archive](reports/README.md). The best of the tests: [high-score index](reports/high-scores.md) (⭐4 and up). The latest 30:
 
 - [2026-12-24](reports/2026-12-24.md)
 - [2026-12-23](reports/2026-12-23.md)
