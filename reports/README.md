@@ -2,8 +2,9 @@
 
 Every daily edition since 2026-10-14, newest first. The [README](../README.md) lists the latest 30; this page keeps the full archive reachable.
 
-## 2026-12 (23 editions)
+## 2026-12 (24 editions)
 
+- [2026-12-26](2026-12-26.md) — The most-starred project needs your phone and your model key, fake skills topped a directory, a Word skill forgets its own dependencies, and your agent can now read private fund filings for free.
 - [2026-12-24](2026-12-24.md) — An old platform tops Trending, AI builds machines overnight, a spreadsheet that reads blank, and fresh docs your agent could not fetch here.
 - [2026-12-23](2026-12-23.md) — NVIDIA's agent wants a spare desktop and your model key, tests are how you trust an agent, one function replaces six, and a memory that catches its own contradictions.
 - [2026-12-22](2026-12-22.md) — A hacker that installs cleanly but will not scan without your model key, proof that writing proved effort, a skill that shrinks your rule file by 46%, and knowledge your agent can check before trusting.

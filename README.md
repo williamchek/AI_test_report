@@ -32,6 +32,7 @@ Long-form deep-research features, in English and Traditional Chinese: [articles/
 
 Every edition since 2026-10-14: [full archive](reports/README.md). The best of the tests: [high-score index](reports/high-scores.md) (⭐4 and up). The latest 30:
 
+- [2026-12-26](reports/2026-12-26.md)
 - [2026-12-24](reports/2026-12-24.md)
 - [2026-12-23](reports/2026-12-23.md)
 - [2026-12-22](reports/2026-12-22.md)
@@ -61,4 +62,3 @@ Every edition since 2026-10-14: [full archive](reports/README.md). The best of t
 - [2026-11-26](reports/2026-11-26.md)
 - [2026-11-25](reports/2026-11-25.md)
 - [2026-11-24](reports/2026-11-24.md)
-- [2026-11-23](reports/2026-11-23.md)

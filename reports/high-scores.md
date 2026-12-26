@@ -1,6 +1,6 @@
-# High-score index (⭐4 and up, through 2026-12-24)
+# High-score index (⭐4 and up, through 2026-12-26)
 
-Across 63 daily editions, 4 items scored ⭐5/5 and 137 scored ⭐4/5. This index groups them by category and links back to the edition that tested each one, so you can find that good tool again without digging through every report. Scores are strict here: ⭐5 means every claim tested checked out, ⭐4 means it works with caveats worth knowing.
+Across 64 daily editions, 4 items scored ⭐5/5 and 139 scored ⭐4/5. This index groups them by category and links back to the edition that tested each one, so you can find that good tool again without digging through every report. Scores are strict here: ⭐5 means every claim tested checked out, ⭐4 means it works with caveats worth knowing.
 
 
 ## ⭐5/5 (4 items)
@@ -16,11 +16,12 @@ Across 63 daily editions, 4 items scored ⭐5/5 and 137 scored ⭐4/5. This inde
 - [mcp-server-time](2026-12-19.md)（2026-12-19）— a clock your AI can actually read, in any city on Earth
 - [mcp-rupiah](2026-11-23.md)（2026-11-23）— Indonesian Rupiah tools for your AI assistant, no key needed
 
-## ⭐4/5 (137 items)
+## ⭐4/5 (139 items)
 
 
-### 🛠️ Agent skill tests (51)
+### 🛠️ Agent skill tests (52)
 
+- [docx](2026-12-26.md)（2026-12-26）— Anthropic's Word skill gets the document right and the setup wrong
 - [xlsx](2026-12-24.md)（2026-12-24）— your agent's spreadsheet reads as blank until this skill recalculates it
 
 - [codebase-design](2026-12-23.md)（2026-12-23）— six functions your caller had to conduct in the right order, reduced to one
@@ -74,8 +75,9 @@ Across 63 daily editions, 4 items scored ⭐5/5 and 137 scored ⭐4/5. This inde
 - [report-with-images](2026-10-19.md)（2026-10-19）— one instruction turns research into a finished report with real captioned pictures
 - [founder-skill](2026-10-16.md)（2026-10-16）— 11 AI playbooks that stress-test a business idea, and the math tools passed every check
 
-### 🔌 MCP tests (40)
+### 🔌 MCP tests (41)
 
+- [quarry-formd-mcp](2026-12-26.md)（2026-12-26）— private fund filings your agent can read, no key, with an upsell in every answer
 - [local-memory-mcp](2026-12-23.md)（2026-12-23）— a memory for your agent that catches its own contradictions, and keeps secrets in plain text
 - [knolo](2026-12-22.md)（2026-12-22）— hand your agent knowledge it can verify before it trusts
 - [env-guard-mcp](2026-12-21.md)（2026-12-21）— it reads your secrets file and refuses to repeat it
