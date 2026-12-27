@@ -2,7 +2,9 @@
 
 Every daily edition since 2026-10-14, newest first. The [README](../README.md) lists the latest 30; this page keeps the full archive reachable.
 
-## 2026-12 (24 editions)
+## 2026-12 (25 editions)
+
+- [2026-12-27](2026-12-27.md) — A news radar I could not switch on, software faster to build than to plan, a Slack emoji in 29.8 KB, and Taiwan headlines inside your agent.
 
 - [2026-12-26](2026-12-26.md) — The most-starred project needs your phone and your model key, fake skills topped a directory, a Word skill forgets its own dependencies, and your agent can now read private fund filings for free.
 - [2026-12-24](2026-12-24.md) — An old platform tops Trending, AI builds machines overnight, a spreadsheet that reads blank, and fresh docs your agent could not fetch here.

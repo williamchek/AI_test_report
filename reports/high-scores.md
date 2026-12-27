@@ -1,6 +1,6 @@
-# High-score index (⭐4 and up, through 2026-12-26)
+# High-score index (⭐4 and up, through 2026-12-27)
 
-Across 64 daily editions, 4 items scored ⭐5/5 and 139 scored ⭐4/5. This index groups them by category and links back to the edition that tested each one, so you can find that good tool again without digging through every report. Scores are strict here: ⭐5 means every claim tested checked out, ⭐4 means it works with caveats worth knowing.
+Across 65 daily editions, 4 items scored ⭐5/5 and 141 scored ⭐4/5. This index groups them by category and links back to the edition that tested each one, so you can find that good tool again without digging through every report. Scores are strict here: ⭐5 means every claim tested checked out, ⭐4 means it works with caveats worth knowing.
 
 
 ## ⭐5/5 (4 items)
@@ -16,10 +16,12 @@ Across 64 daily editions, 4 items scored ⭐5/5 and 139 scored ⭐4/5. This inde
 - [mcp-server-time](2026-12-19.md)（2026-12-19）— a clock your AI can actually read, in any city on Earth
 - [mcp-rupiah](2026-11-23.md)（2026-11-23）— Indonesian Rupiah tools for your AI assistant, no key needed
 
-## ⭐4/5 (139 items)
+## ⭐4/5 (141 items)
 
 
-### 🛠️ Agent skill tests (52)
+### 🛠️ Agent skill tests (53)
+
+- [slack-gif-creator](2026-12-27.md)（2026-12-27）— a proper Slack emoji in one pass, checked by a ruler that only measures size
 
 - [docx](2026-12-26.md)（2026-12-26）— Anthropic's Word skill gets the document right and the setup wrong
 - [xlsx](2026-12-24.md)（2026-12-24）— your agent's spreadsheet reads as blank until this skill recalculates it
@@ -75,7 +77,9 @@ Across 64 daily editions, 4 items scored ⭐5/5 and 139 scored ⭐4/5. This inde
 - [report-with-images](2026-10-19.md)（2026-10-19）— one instruction turns research into a finished report with real captioned pictures
 - [founder-skill](2026-10-16.md)（2026-10-16）— 11 AI playbooks that stress-test a business idea, and the math tools passed every check
 
-### 🔌 MCP tests (41)
+### 🔌 MCP tests (42)
+
+- [mcp-tw-news](2026-12-27.md)（2026-12-27）— this morning's Taiwan headlines inside your agent, no key
 
 - [quarry-formd-mcp](2026-12-26.md)（2026-12-26）— private fund filings your agent can read, no key, with an upsell in every answer
 - [local-memory-mcp](2026-12-23.md)（2026-12-23）— a memory for your agent that catches its own contradictions, and keeps secrets in plain text
