@@ -1,6 +1,6 @@
-# High-score index (⭐4 and up, through 2026-12-27)
+# High-score index (⭐4 and up, through 2026-12-28)
 
-Across 65 daily editions, 4 items scored ⭐5/5 and 141 scored ⭐4/5. This index groups them by category and links back to the edition that tested each one, so you can find that good tool again without digging through every report. Scores are strict here: ⭐5 means every claim tested checked out, ⭐4 means it works with caveats worth knowing.
+Across 66 daily editions, 4 items scored ⭐5/5 and 142 scored ⭐4/5. This index groups them by category and links back to the edition that tested each one, so you can find that good tool again without digging through every report. Scores are strict here: ⭐5 means every claim tested checked out, ⭐4 means it works with caveats worth knowing.
 
 
 ## ⭐5/5 (4 items)
@@ -16,11 +16,12 @@ Across 65 daily editions, 4 items scored ⭐5/5 and 141 scored ⭐4/5. This inde
 - [mcp-server-time](2026-12-19.md)（2026-12-19）— a clock your AI can actually read, in any city on Earth
 - [mcp-rupiah](2026-11-23.md)（2026-11-23）— Indonesian Rupiah tools for your AI assistant, no key needed
 
-## ⭐4/5 (141 items)
+## ⭐4/5 (142 items)
 
 
-### 🛠️ Agent skill tests (53)
+### 🛠️ Agent skill tests (54)
 
+- [skill-creator](2026-12-28.md)（2026-12-28）— Anthropic's skill for making skills, with a checker that passes an empty one
 - [slack-gif-creator](2026-12-27.md)（2026-12-27）— a proper Slack emoji in one pass, checked by a ruler that only measures size
 
 - [docx](2026-12-26.md)（2026-12-26）— Anthropic's Word skill gets the document right and the setup wrong
