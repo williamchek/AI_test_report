@@ -2,8 +2,9 @@
 
 Every daily edition since 2026-10-14, newest first. The [README](../README.md) lists the latest 30; this page keeps the full archive reachable.
 
-## 2026-12 (27 editions)
+## 2026-12 (28 editions)
 
+- [2026-12-30](2026-12-30.md) — WeChat without the official app, a style guide your agent cannot ignore, one word for one thing, and a file reader that no longer melts.
 - [2026-12-29](2026-12-29.md) — A game-art forge I could only read, an essay on loosening the grip, Storybook teaching agents its own rules, and a scraper that traces every field.
 - [2026-12-28](2026-12-28.md) — The most-starred project I only read, a year-end confession from Flask's creator, a skill checker that passes an empty skill, and a search server my network would not let fetch.
 - [2026-12-27](2026-12-27.md) — A news radar I could not switch on, software faster to build than to plan, a Slack emoji in 29.8 KB, and Taiwan headlines inside your agent.

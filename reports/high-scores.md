@@ -1,6 +1,6 @@
-# High-score index (⭐4 and up, through 2026-12-29)
+# High-score index (⭐4 and up, through 2026-12-30)
 
-Across 67 daily editions, 4 items scored ⭐5/5 and 144 scored ⭐4/5. This index groups them by category and links back to the edition that tested each one, so you can find that good tool again without digging through every report. Scores are strict here: ⭐5 means every claim tested checked out, ⭐4 means it works with caveats worth knowing.
+Across 68 daily editions, 4 items scored ⭐5/5 and 147 scored ⭐4/5. This index groups them by category and links back to the edition that tested each one, so you can find that good tool again without digging through every report. Scores are strict here: ⭐5 means every claim tested checked out, ⭐4 means it works with caveats worth knowing.
 
 
 ## ⭐5/5 (4 items)
@@ -16,11 +16,12 @@ Across 67 daily editions, 4 items scored ⭐5/5 and 144 scored ⭐4/5. This inde
 - [mcp-server-time](2026-12-19.md)（2026-12-19）— a clock your AI can actually read, in any city on Earth
 - [mcp-rupiah](2026-11-23.md)（2026-11-23）— Indonesian Rupiah tools for your AI assistant, no key needed
 
-## ⭐4/5 (144 items)
+## ⭐4/5 (147 items)
 
 
-### 🛠️ Agent skill tests (55)
+### 🛠️ Agent skill tests (56)
 
+- [domain-modeling](2026-12-30.md)（2026-12-30）— one word for one thing, written down the moment it is decided
 - [Storybook agent skills](2026-12-29.md)（2026-12-29）— Storybook teaches your agent the house rules, then checks the homework list
 - [skill-creator](2026-12-28.md)（2026-12-28）— Anthropic's skill for making skills, with a checker that passes an empty one
 - [slack-gif-creator](2026-12-27.md)（2026-12-27）— a proper Slack emoji in one pass, checked by a ruler that only measures size
@@ -79,8 +80,9 @@ Across 67 daily editions, 4 items scored ⭐5/5 and 144 scored ⭐4/5. This inde
 - [report-with-images](2026-10-19.md)（2026-10-19）— one instruction turns research into a finished report with real captioned pictures
 - [founder-skill](2026-10-16.md)（2026-10-16）— 11 AI playbooks that stress-test a business idea, and the math tools passed every check
 
-### 🔌 MCP tests (43)
+### 🔌 MCP tests (44)
 
+- [server-filesystem 2.5.0](2026-12-30.md)（2026-12-30）— one long line could freeze your agent's file access, now it cannot
 - [magic-scraper](2026-12-29.md)（2026-12-29）— a scraper for your agent that shows where every field came from
 - [mcp-tw-news](2026-12-27.md)（2026-12-27）— this morning's Taiwan headlines inside your agent, no key
 
@@ -126,8 +128,9 @@ Across 67 daily editions, 4 items scored ⭐5/5 and 144 scored ⭐4/5. This inde
 - [since-cutoff](2026-10-19.md)（2026-10-19）— warns you when your AI assistant's library knowledge is out of date
 - [fetch server v1.0.0](2026-10-16.md)（2026-10-16）— the official fetch server finally refuses internal addresses, and I watched it do it
 
-### 🆕 Open-source project tests (45)
+### 🆕 Open-source project tests (46)
 
+- [agent-wechat](2026-12-30.md)（2026-12-30）— WeChat in your terminal, and your agent can drive it
 - [mlflow](2026-12-24.md)（2026-12-24）— a lab notebook that remembers every AI experiment you ran
 
 - [GNM](2026-12-21.md)（2026-12-21）— Google's face with dials: turn identity one way, expression another
