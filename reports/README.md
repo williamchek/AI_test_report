@@ -2,6 +2,10 @@
 
 Every daily edition since 2026-10-14, newest first. The [README](../README.md) lists the latest 30; this page keeps the full archive reachable.
 
+## 2027-01 (1 edition)
+
+- [2027-01-01](2027-01-01.md) — A document reader stopped at the download door, programmers who stopped reading code, a skill that guards your numbers, and a task board two agents cannot both grab.
+
 ## 2026-12 (29 editions)
 
 - [2026-12-31](2026-12-31.md) — A graphics card running at half speed on purpose, a busier-than-ever coder, a page that stops looking AI-made, and game art your agent can slice.
